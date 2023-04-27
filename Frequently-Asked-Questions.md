@@ -1,18 +1,18 @@
 ### What are installer packages?
 
-[Please see the Glossary](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Glossary).
+[Please see the Glossary](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Glossary#installer-package).
 
 ### What is notarization?
 
-[Please see the Glossary](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Glossary).
+[Please see the Glossary](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Glossary#notarization).
 
 ### What are payload-free packages?
 
-[Please see the Glossary](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Glossary).
+[Please see the Glossary](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Glossary#payload-free-package).
 
 ### What are receipts?
 
-[Please see the Glossary](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Glossary).
+[Please see the Glossary](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Glossary#receipt).
 
 ### What is if signing cannot be enabled?
 
