@@ -6,9 +6,9 @@
 
 [Please see the Glossary](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Glossary#notarization).
 
-### What are payload-free packages?
+### What are payload-free installer packages?
 
-[Please see the Glossary](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Glossary#payload-free-package).
+[Please see the Glossary](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Glossary#payload-free-installer-package).
 
 ### What are installer package receipts?
 
