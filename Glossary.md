@@ -4,7 +4,7 @@ A file with a  .pkg  file extension which is used on macOS. It normally contains
 
  
 
-## Payload-free package
+## Payload-free installer package
 
 Payload-free packages are installer packages for macOS that exist only to run scripts. They don't install any files, which would be referred to as the installer package's payload. With no payload included with these installer packages, the installer packages built by this tool are referred to as  payload-free .
 
