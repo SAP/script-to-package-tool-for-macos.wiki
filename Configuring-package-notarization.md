@@ -28,4 +28,4 @@ Once package signing has been configured and an app-specific password for the re
 
 **Reverting to Default Settings**
 
-To change back to the default setting, please use the procedure available via the link: [Removing notarization credentials](https://LINK/) 
+To change back to the default setting, please use the procedure available via the link: [Removing notarization credentials](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Removing-notarization-credentials) 
