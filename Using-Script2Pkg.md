@@ -2,7 +2,7 @@
 
 To create a payload-free package using this app, you will need two things:
 
-* The Script2Pkg app
+* The app
 * A script
 
 Once you have both of those items available, please use the procedure to create a payload-free package.
