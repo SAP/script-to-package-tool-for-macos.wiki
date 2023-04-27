@@ -1,5 +1,3 @@
-## Removing notarization credentials
-
 Once you have entered credentials for notarization, they are stored in your account’s login keychain. If you wish to invalidate these credentials later, use the following procedure:
 
 1. Go to the `Script2Pkg` menu and select `Settings…`
