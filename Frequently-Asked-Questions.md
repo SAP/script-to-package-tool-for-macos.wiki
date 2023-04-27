@@ -10,9 +10,9 @@
 
 [Please see the Glossary](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Glossary#payload-free-package).
 
-### What are receipts?
+### What are installer package receipts?
 
-[Please see the Glossary](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Glossary#receipt).
+[Please see the Glossary](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Glossary#installer-package-receipt).
 
 ### What is if signing cannot be enabled?
 
