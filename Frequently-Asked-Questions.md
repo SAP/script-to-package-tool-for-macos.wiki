@@ -2,14 +2,14 @@
 
 **Signing cannot be enabled.**
 
-If the  Sign packages  checkbox is grayed-out, please check if you have at least one valid Developer ID Installer certificate in your login Keychain.
+If the **Sign packages** checkbox is grayed-out, please check if you have at least one valid Developer ID Installer certificate in your login Keychain.
 
 ### What is if notarizing cannot be enabled? 
 
 **Notarizing cannot be enabled.**
 
-The  Notarize packages  checkbox is enabled if the  Sign packages  checkbox has been checked and if either a supported version of Xcode or the Command Line Tools for Xcode is installed on your Mac. If you have multiple versions of the Command Line Tools for Xcode installed, please make sure you have activated a supported version running the  xcode-select  command from Terminal.
+The **Notarize packages** checkbox is enabled if the **Sign packages** checkbox has been checked and if either a supported version of Xcode or the Command Line Tools for Xcode is installed on your Mac. If you have multiple versions of the Command Line Tools for Xcode installed, please make sure you have activated a supported version running the [xcode-select](https://www.manpagez.com/man/1/xcode-select/) command from Terminal.
 
 If a large number of packages are built at once, a notification is not displayed for each generated package.
 
-Open System Settings or System Preferences, depending on your macOS version, and then select  Notifications . Find Script2Pkg in the list of applications and change the notification style to  Alerts .
+Open System Settings or System Preferences, depending on your macOS version, and then select **Notifications**. Find **Script2Pkg** in the list of applications and change the notification style to **Alerts**.
