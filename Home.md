@@ -4,6 +4,5 @@ Welcome to the Script2Pkg wiki! Please see the links below for assistance with t
 
 * [Installation](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Installation)
 * [Uninstallation](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Uninstallation)
-* [Using script-to-package-tool-for-macos](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Using-script-to-package-tool-for-macos)
-* [Managing script-to-package-tool-for-macos](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Managing-script-to-package-tool-for-macos)
+* [Using Script2Pkg](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Using-Script2Pkg)
 * [Frequently Asked Questions](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Frequently-Asked-Questions)
