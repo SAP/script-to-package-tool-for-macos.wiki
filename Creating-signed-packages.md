@@ -3,7 +3,7 @@
 To create a signed payload-free package using this app, you will need these things:
  
 * The app
-* The app configured for signing.
+* [The app configured for signing](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Configuring-package-signing)
 * A script
 
 Once you have all items available, please use the procedure to create a signed payload-free package:
