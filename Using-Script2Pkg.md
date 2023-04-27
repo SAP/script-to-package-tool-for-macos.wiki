@@ -233,7 +233,9 @@ All macOS installer packages need an identifier so that macOS can recognize if a
 
 By default, the package identifier used by the app will begin with the following:  corp.sap.Script2Pkg
 
-This is referred to in the context of the app as the  identifier prefix . The remainder of the identifier will be a UUID. For example, using the default settings will may result in a package with the following package identifier:  corp.sap.Script2Pkg.5BA0E8CB-99B2-4FC2-85AE-0C1CC85ACC05
+This is referred to in the context of the app as the  identifier prefix . The remainder of the identifier will be a UUID. For example, using the default settings will may result in a package with the following package identifier:  
+
+`corp.sap.Script2Pkg.5BA0E8CB-99B2-4FC2-85AE-0C1CC85ACC05`
 
  
 
