@@ -2,13 +2,16 @@
 
 Notarization is an additional safeguard against signed installer packages being modified by a malicious third party. The Apple notary service is an automated system that scans an installer package for malicious content and checks for code-signing issues, so notarization ensures that Apple has verified that the signed code is free of malicious content. For more information on notarization, please see the [FAQ](https://LINK/) 
 
-To use notarization with this app, an app-specific password for the Apple ID of an Apple Developer account. This may be the same account which generated your Developer ID Installer certificate, but this is not required. For more information on this, please see the following link: [Customizing the notarization workflow](https://developer.apple.com/documentation/security/notarizing_macos_software_before_distribution/customizing_the_notarization_workflow)
+To use notarization with this app, you will need an app-specific password for the Apple ID of an Apple Developer account. This may be the same account which generated your Developer ID Installer certificate, but this is not required. For more information on this, please see the following link: [Customizing the notarization workflow](https://developer.apple.com/documentation/security/notarizing_macos_software_before_distribution/customizing_the_notarization_workflow)
 
 For more information on creating app-specific passwords, please see the following link:  [Sign in to apps with your Apple ID using app-specific passwords](https://support.apple.com/HT204397) 
 
-To configure notarization, you will first need to configure package signing:  [Configuring package signing](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Configuring-package-signing) 
+To configure notarization, you will to do the following:
 
-Once package signing has been configured and an app-specific password for the relevant Apple Developer account is available, use the following procedure to enable the app’s notarization options:
+* Configure package signing:  [Configuring package signing](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Configuring-package-signing)
+* If Xcode or the Xcode command line tools are not already installed, [install the necessary support tools](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Installing-support-tools).
+
+Once the needed support tools have been installed, package signing has been configured and an app-specific password for the relevant Apple Developer account is available, use the following procedure to enable the app’s notarization options:
 
 1. Launch the app.
 
