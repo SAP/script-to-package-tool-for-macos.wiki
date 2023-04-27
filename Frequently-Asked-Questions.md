@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 ### What is if signing cannot be enabled?
 
 **Signing cannot be enabled.**
