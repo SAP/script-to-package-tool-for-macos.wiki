@@ -1,5 +1,3 @@
-## Installing support tools
-
 To notarize installer packages, Xcode 13, the Command Line Tools for Xcode 13, or later versions of these tools are required. If compatible versions of these tools are not installed, the app can assist with installing the Command Line Tools for Xcode. To do this, use the following procedure: 
 
 1. Go to the `Script2Pkg` menu and select `Settings…`
