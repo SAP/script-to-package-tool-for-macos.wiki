@@ -24,6 +24,6 @@ The **Notarize packages** checkbox is enabled if the **Sign packages** checkbox 
 
 ### What if I'm not seeing notifications? 
 
-If a large number of packages are built at once, a notification is not displayed for each generated package.
-
 Open System Settings or System Preferences, depending on your macOS version, and then select **Notifications**. Find **Script2Pkg** in the list of applications and change the notification style to **Alerts**.
+
+**Note:** If a large number of packages are built at once, a notification is not displayed for each generated package.
