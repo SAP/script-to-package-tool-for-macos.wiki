@@ -14,13 +14,13 @@
 
 [Please see the Glossary](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Glossary#installer-package-receipt).
 
-### What is if signing cannot be enabled?
+### What if signing cannot be enabled?
 
 **Signing cannot be enabled.**
 
 If the **Sign packages** checkbox is grayed-out, please check if you have at least one valid Developer ID Installer certificate in your login Keychain.
 
-### What is if notarizing cannot be enabled? 
+### What if notarizing cannot be enabled? 
 
 **Notarizing cannot be enabled.**
 
