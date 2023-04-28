@@ -16,13 +16,9 @@
 
 ### What if signing cannot be enabled?
 
-**Signing cannot be enabled.**
-
 If the **Sign packages** checkbox is grayed-out, please check if you have at least one valid Developer ID Installer certificate in your login Keychain.
 
 ### What if notarizing cannot be enabled? 
-
-**Notarizing cannot be enabled.**
 
 The **Notarize packages** checkbox is enabled if the **Sign packages** checkbox has been checked and if either a supported version of Xcode or the Command Line Tools for Xcode is installed on your Mac. If you have multiple versions of the Command Line Tools for Xcode installed, please make sure you have activated a supported version running the [xcode-select](https://www.manpagez.com/man/1/xcode-select/) command from Terminal.
 
