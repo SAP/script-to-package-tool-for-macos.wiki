@@ -1,12 +1,14 @@
 ## Installer package
 
-A file with a  .pkg  file extension which is used on macOS. It normally contains an archive of files to install and information on where to install them. It can also include additional resources like Read Me or license documents, as well as scripts to run before or after the installation.
+A file with a `.pkg` file extension which is used on macOS. It normally contains an archive of files to install and information on where to install them. It can also include additional resources like Read Me or license documents, as well as scripts to run before or after the installation. There are two types of installer packages:
 
+* Component packages: these are the standard type of installer package, which contain an archive of files to install and the information on where the files should be installed.
+* Distribution packages: These packages can contain one or more component packages, and may also include additional resources to customize and control the user interface shown in the Installer application.
  
 
 ## Payload-free installer package
 
-Payload-free packages are installer packages for macOS that exist only to run scripts. They don't install any files, which would be referred to as the installer package's payload. With no payload included with these installer packages, the installer packages built by this tool are referred to as  payload-free .
+Payload-free packages are installer packages for macOS that exist only to run scripts. They don't install any files, which would be referred to as the installer package's payload. With no payload included with these installer packages, the installer packages built by this tool are referred to as `payload-free`.
 
  
 
