@@ -12,7 +12,7 @@ Once you have both of those items available, please use the procedure to create 
 1. Launch the app.
 
 
-![mainwindow_disabled](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_disabled.png)
+![mainwindow_disabled](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_disabled.png)
 
 
 2. Click the `Select scripts` button.
@@ -21,12 +21,12 @@ Once you have both of those items available, please use the procedure to create 
 
 3. In the window which appears, select the script(s) you want to use and click the  `Build` button.
 
-![mainwindow_choosescript](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_choosescript.png)
+![mainwindow_choosescript](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_choosescript.png)
 
 
 4. Installer package(s) will be created and stored in the same location as the script(s) which were selected. Each installer package will have the same name as the source script.
 
-![finder_package.png](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/finder_package.png)
+![finder_package.png](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/finder_package.png)
 
 
 ## Creating signed packages
@@ -43,24 +43,55 @@ Once you have all items available, please use the procedure to create a signed p
 
 1. Launch the app.
 
-![mainwindow_noselection](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_noselection.png)
+![mainwindow_noselection](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_noselection.png)
 
 
 
 2. Select the `Sign packages` option.
 
-![mainwindow_signing.png](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_signing.png)
+![mainwindow_signing.png](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_signing.png)
 
 
 3. Click the `Select scripts`button.
 
 4. In the window which appears, select the script(s) you want to use and click the  `Build` button.
 
-![mainwindow_choosescript](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_choosescript.png)
+![mainwindow_choosescript](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_choosescript.png)
 
 5. Installer package(s) will be created and stored in the same location as the script(s) which were selected. Each installer package will have the same name as the source script.
 
-![finder_package](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/finder_package.png)
+![finder_package](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/finder_package.png)
+
+## Signing existing packages
+
+The app is able to sign existing packages. This allows you to sign an existing package that not has been signed or to resign a package with an expired signature. Once you have an installer package you want to sign, please use the procedure below:
+
+
+1. Launch the app.
+
+![mainwindow_noselection](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_noselection.png)
+
+
+2. Make sure the `Sign packages` option is selected.
+
+![mainwindow_signing.png](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_signing.png)
+
+
+3. Under the `File`  menu, choose `Sign Existing Package…`
+
+![menu_file_sign](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_file_sign.png)
+
+4. Select the package you want to sign and click the `Sign` button.
+
+![menu_file_sign_select](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_file_sign_select.png)
+
+5. If the package is already signed, the app asks you if the existing signature should be replaced. Click the `Replace` button to continue.
+
+![sign_existing_replace](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/sign_existing_replace.png)
+
+6. The app will report back if signing was successful.
+
+![sign_existing_success](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/sign_existing_success.png)
 
 ## Creating notarized packages
 
@@ -78,26 +109,92 @@ Once you have all items available, please use the procedure to create a signed a
 
 1. Launch the app.
 
-![mainwindow_noselection](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_noselection.png)
+![mainwindow_noselection](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_noselection.png)
 
 2. Select the `Sign packages` option.
 
-![mainwindow_signing](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_signing.png)
+![mainwindow_signing](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_signing.png)
 
 3. Select the `Notarize packages` option.
 
-![mainwindow_notarizing](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_notarizing.png)
+![mainwindow_notarizing](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_notarizing.png)
 
 4. Click the `Select scripts` button.
 
 5. In the window which appears, select the script(s) you want to use and click the  `Build` button.
 
 
-![mainwindow_choosescript](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_choosescript.png)
+![mainwindow_choosescript](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_choosescript.png)
 
 6. Installer package(s) will be created and stored in the same location as the script(s) which were selected. Each installer package will have the same name as the source script.
 
-![finder_package](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/finder_package.png)
+![finder_package](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/finder_package.png)
+
+## Notarizing existing packages
+
+The app is able to notarize existing packages. Once you have an installer package you want to notarize, please use the procedure below:
+
+1. Launch the app.
+
+![mainwindow_noselection](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_noselection.png)
+
+2. Make sure the `Sign packages` and the `Notarize packages` options are selected.
+
+![mainwindow_notarizing](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_notarizing.png)
+
+3. Under the `File` menu, choose `Notarize Existing Package…`
+
+![menu_file_notarize](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_file_notarize.png)
+
+4. Select the package you want to notarize and click the `Notarize` button.
+
+![menu_file_notarize_select](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_file_notarize_select.png)
+
+Notarizing a package (especially very large ones) may take a while…
+
+![notarize_exisiting_wait](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/notarize_exisiting_wait.png)
+
+5. The app will report back if notarization was successful.
+
+![notarize_existing_success](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/notarize_existing_success.png)
+
+## Creating folder-based packages
+
+You may need to create an installer package where you need to provide additional resources to the script you're trying to package into an installer package. These resources may be an additional script, an application binary, or even another installer package. This tool provides an option for doing so, with the following requirements:
+
+You must create a folder. Inside the folder, you must have ***at least one script*** named exactly as follows:
+
+* `preinstall`
+* `postinstall`
+
+These scripts ***must also be set as executable files***. The reason is that two categories of scripts have been defined for use with installer packages:
+
+* `preinstall`: The `preinstall` script is run before files are being installed. If the script does not return an exit status of zero, Installer will cancel the installation.
+* `postinstall`: The `postinstall` script is run after files have been installed. If the script does not return an exit status of zero, Installer will declare the installation failed.
+
+The names of the scripts must also be exactly as described, as the Installer application can only use executable files with those names as scripts which can run pre-installation and post-installation actions. If the file names are different, Installer will not recognize or use them.
+
+Once you have all items available, please use the procedure to create the package:
+
+1. Launch the app.
+
+![mainwindow_noselection](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_noselection.png)
+
+
+2. If you want to sign the installer package you're creating, make sure at least the `Sign packages` option is selected. Also select the  `Notarize packages` option if you want the package to be notarized.
+
+![mainwindow_signing.png](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_signing.png)
+
+3. Click the `Select scripts`button.
+
+4. In the window which appears, select the folder containing your components and click the `Build` button. In this example, the `jq` binary is included besides the `postinstall` script, so the `postinstall` script can run `jq` right from within the package without installing it.
+
+![mainwindow_choosefolder](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_choosefolder.png)
+
+5. The installer package will be created and stored in the same location as the folder which was selected. The installer package will have the same name as the source folder.
+
+![finder_package](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/finder_package.png)
+
 
 ## Verifying installer packages
 
@@ -115,31 +212,31 @@ Once you have an installer package that you want to check, please use the proced
 
 2. Under the `File` menu, choose `Validate Package Signature…`
 
-![menu_file_validate](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_file_validate.png)
+![menu_file_validate](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_file_validate.png)
 
 3. Select the package you want to check and click the `Validate` button.
 
-![menu_file_validate_select](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_file_validate_select.png)
+![menu_file_validate_select](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_file_validate_select.png)
 
 The app will report back on the package signing and notarization status.
 
 
 Package not signed or notarized
 
-![validation_unsigned](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/validation_unsigned.png)
+![validation_unsigned](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/validation_unsigned.png)
 
 
 Package signed with an expired certificate
 
-![validation_expired](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/validation_expired.png)
+![validation_expired](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/validation_expired.png)
 
 Package signed with a valid certificate and not notarized
 
-![validation_signed](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/validation_signed.png)
+![validation_signed](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/validation_signed.png)
 
 Package signed with a valid certificate and notarized
 
-![validation_notarized](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/validation_notarized.png)
+![validation_notarized](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/validation_notarized.png)
 
 ## Notifying about new packages
 
@@ -148,19 +245,19 @@ To configure notifications about new packages following their creation, use the 
 
 1. Go to the `Script2Pkg` menu and select `Settings…`
 
-![menu_script2pkg_settings](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png)
+![menu_script2pkg_settings](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_script2pkg_settings.png)
 
 2. Select the `General` option.
 
-![settings_general](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_general.png)
+![settings_general_toolsmissing](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_general_toolsmissing.png)
 
 3. To enable notifications, select the `Show notification when packaging has been finished` option.
 
-![settings_general_notifications](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_general_notifications.png)
+![settings_general_notifications](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_general_notifications.png)
 
 With the the `Show notification when packaging has been finished` option enabled, creation of new packages will include a notification from Notification Center similar to the one shown below.
 
-![notification](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/notification.png)
+![notification](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/notification.png)
 
 **Reverting to Default Settings**
 
@@ -173,26 +270,26 @@ By default, new packages will be stored in the same location as the selected scr
 
 1. Go to the `Script2Pkg` menu and select `Settings…`
 
- ![menu_script2pkg_settings](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png)
+ ![menu_script2pkg_settings](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_script2pkg_settings.png)
  
 
 2. Select the `Locations` option.
 
-![settings_locations_overwrite_selected](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_locations_overwrite_selected.png)
+![settings_locations_overwrite_selected](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_locations_overwrite_selected.png)
 
 To change the location where packages are stored following their creation, select the  `Package location:`  drop-down menu and select a new location.
 
-![settings_locations_other](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_locations_other.png)
+![settings_locations_other](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_locations_other.png)
 
-![settings_locations_choose](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_locations_choose.png)
+![settings_locations_choose](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_locations_choose.png)
 
-![settings_locations_sameasscript](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_locations_sameasscript.png)
+![settings_locations_sameasscript](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_locations_sameasscript.png)
 
 **Reverting to Default Settings**
 
 To change back to the default location, select the  `Package location:`  drop-down menu and select the `Same as script` option.
 
-![menu_script2pkg_settings](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png)
+![menu_script2pkg_settings](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_script2pkg_settings.png)
 
 ## Duplicate package name handling
 
@@ -204,25 +301,25 @@ To configure new packages to automatically overwrite existing packages as part o
 
 1. Go to the `Script2Pkg` menu and select `Settings…`
 
- ![menu_script2pkg_settings](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png)
+ ![menu_script2pkg_settings](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_script2pkg_settings.png)
  
  2. Select the `Locations` option.
  
- ![settings_locations](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_locations.png)
+ ![settings_locations](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_locations.png)
 
 
 3. Select the `If package exists:` drop-down menu and choose `Overwrite new package`.
 
- ![settings_locations_overwrite](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_locations_overwrite.png)
+ ![settings_locations_overwrite](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_locations_overwrite.png)
 
- ![settings_locations_overwrite_selected](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_locations_overwrite_selected.png)
+ ![settings_locations_overwrite_selected](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_locations_overwrite_selected.png)
  
 
 **Reverting to Default Settings**
 
 To change back to the default setting, select the `If package exists:` drop-down menu and choose `Rename new package`.
 
- ![settings_locations_rename](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_locations_rename.png)
+ ![settings_locations_rename](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_locations_rename.png)
 
 
 ## Setting package identifier
@@ -243,22 +340,22 @@ If you want to choose an alternate identifier prefix, use the following procedur
 
 1. Go to the `Script2Pkg` menu and select `Settings…`
 
- ![menu_script2pkg_settings](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png)
+ ![menu_script2pkg_settings](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_script2pkg_settings.png)
  
  2. Select the `Packaging` option.
  
- ![settings_packaging](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_packaging.png)
+ ![settings_packaging](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_packaging.png)
 
 
 3. Click in the `Package identifier prefix:` entry blank and enter whatever you want as the new identifier prefix. Packages created by the app will now use this identifier prefix, followed by a UUID, as the package identifier.
 
- ![settings_packaging_identifier](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_packaging_identifier.png)
+ ![settings_packaging_identifier](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_packaging_identifier.png)
 
 If you want to have whatever you entered into the `Package identifier prefix:` entry blank to be the complete package identifier, enable the  Use prefix as fixed package identifier  option.
 
 Packages created by the app will now use the identifier prefix as the package identifier. No UUID information will be added to the package identifier.
 
- ![settings_packaging_identifier_fixed](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_packaging_identifier_fixed.png)
+ ![settings_packaging_identifier_fixed](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_packaging_identifier_fixed.png)
 
 **Reverting to Default Settings**
 
@@ -274,15 +371,15 @@ By default, installer packages created by this tool will not leave an installer 
 
 1. Go to the `Script2Pkg` menu and select `Settings…`
 
- ![menu_script2pkg_settings](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png)
+ ![menu_script2pkg_settings](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_script2pkg_settings.png)
  
  2. Select the `Packaging` option.
 
- ![settings_packaging](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_packaging.png)
+ ![settings_packaging](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_packaging.png)
 
 3. Enable the `Create package receipts` option.
  
- ![settings_packaging_receipts](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_packaging_receipts.png)
+ ![settings_packaging_receipts](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_packaging_receipts.png)
 
 
 **Reverting to Default Settings**
@@ -291,7 +388,7 @@ To reset back to the default settings, uncheck the `Create package receipts` opt
 
 ## Setting package version
 
-A macOS installation package can have an optional version number. This is most useful if the installer package leaves a receipt, as the package identifier and version information are included in the receipt. For more information on installer package receipts,  please see the Glossary .
+A macOS installation package can have an optional version number. This is most useful if the installer package leaves a receipt, as the package identifier and version information are included in the receipt. For more information on installer package receipts, [please see the Glossary](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Glossary).
 
  
 
@@ -303,17 +400,17 @@ If you want to choose an alternate version number, use the following procedure:
 
 1. Go to the `Script2Pkg` menu and select `Settings…`
 
- ![menu_script2pkg_settings](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png)
+ ![menu_script2pkg_settings](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_script2pkg_settings.png)
  
  2. Select the `Packaging` option.
 
- ![settings_packaging](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_packaging.png)
+ ![settings_packaging](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_packaging.png)
 
 
 
 3. Click in the `Default package version:` entry blank and enter whatever numeric value you want as the new version number. Packages created by the app will now use this as the package version number.
 
- ![settings_packaging_version](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_packaging_version.png)
+ ![settings_packaging_version](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_packaging_version.png)
 
 You can also set the app to try and detect version information from the script’s filename. For example, if the script is named as follows, the app can be set to detect the version information and use it when creating the package:  example_3.0.0.sh
 
@@ -325,10 +422,31 @@ You can also set the app to try and detect version information from the script�
 
 * Enable the `Use package version from script name if possible` option. Packages created by the app will now try to identify version information from the script’s name and use that information as the package version number.
 
- ![settings_packaging_versionfromscript](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_packaging_versionfromscript.png)
+ ![settings_packaging_versionfromscript](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_packaging_versionfromscript.png)
 
 **Reverting to Default Settings**
 
 To reset back to the default settings, remove the current entry in the `Default package version:`  entry blank. If applicable, also uncheck the `Use package version from script name if possible` option.
 
 
+## Creating distribution packages
+
+By default, installer packages created by this tool are component packages, but you can set the tool to create distribution packages instead of component packages. Distribution packages are a special format of installer packages and Apple requires their use in place of using component installer packages in certain circumstances. For more information on component and distribution packages, [please see the Glossary](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Glossary).
+
+If you need to create distribution packages, use the following procedure:
+
+1. Go to the `Script2Pkg` menu and select `Settings…`
+
+![menu_script2pkg_settings](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_script2pkg_settings.png)
+
+2. Select the `Packaging` option.
+
+![settings_packaging](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_packaging.png)
+
+3. Enable the `Create distribution packages` option.
+
+![settings_packaging_distribution](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_packaging_distribution.png)
+
+**Reverting to Default Settings**
+
+To reset back to the default settings, uncheck the `Create distribution packages`  option.
