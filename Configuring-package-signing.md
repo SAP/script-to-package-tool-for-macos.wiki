@@ -1,6 +1,6 @@
 To sign an installer package using a code signing certificate, you will need a  Developer ID Installer  certificate installed in a keychain on your Mac. 
 
-Apple has provided documentation on how to obtain and install  Developer ID  certificates: [Create Developer ID certificates](https://https://developer.apple.com/help/account/create-certificates/create-developer-id-certificates)
+Apple has provided documentation on how to obtain and install  Developer ID  certificates: [Create Developer ID certificates](https://developer.apple.com/help/account/create-certificates/create-developer-id-certificates)
 
 If you have Xcode installed, you may use it for creating and managing code signing certificates.  Apple has provided documentation on how to obtain and install  Developer ID  certificates using Xcode: [Manage signing certificates](https://help.apple.com/xcode/mac/current/#/dev154b28f09)
 
