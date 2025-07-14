@@ -1,3 +1,7 @@
+![Script2PkgBanner](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/macOS_script2Pkg_Banner_GitHub.png)
+
+<br/>
+
 ## Create a payload-free package 
 
 To create a payload-free package using this app, you will need two things:
