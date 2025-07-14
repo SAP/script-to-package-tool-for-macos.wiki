@@ -1,3 +1,7 @@
+![Script2PkgBanner](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/macOS_script2Pkg_Banner_GitHub.png)
+
+<br/>
+
 ### What are installer packages?
 
 [Please see the Glossary](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Glossary#installer-package).
