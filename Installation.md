@@ -2,5 +2,4 @@
 
 <br/>
 
-1. Download _Script2Pkg_.
-2. Copy `Script2Pkg` to to the Applications folder on your Mac.
+1. Download and install the [latest _Script2Pkg_ installer package](https://github.com/SAP/script-to-package-tool-for-macos/releases/latest).
