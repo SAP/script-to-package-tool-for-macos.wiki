@@ -65,32 +65,33 @@ Once you have all items available, please use the procedure to create a signed p
 
 The app is able to sign existing packages. This allows you to sign an existing package that not has been signed or to resign a package with an expired signature. Once you have an installer package you want to sign, please use the procedure below:
 
+<br/>
 
 1. Launch the app.
 
-![mainwindow_noselection](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_noselection.png)
-
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_noselection.png" width="619">
 
 2. Make sure the `Sign packages` option is selected.
 
-![mainwindow_signing.png](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_signing.png)
-
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_signing.png" width="619">
 
 3. Under the `File`  menu, choose `Sign Existing Package…`
 
-![menu_file_sign](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_file_sign.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_file_sign.png" width="425">
 
 4. Select the package you want to sign and click the `Sign` button.
 
-![menu_file_sign_select](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_file_sign_select.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_file_sign_select.png" width="942">
 
 5. If the package is already signed, the app asks you if the existing signature should be replaced. Click the `Replace` button to continue.
 
-![sign_existing_replace](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/sign_existing_replace.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/sign_existing_replace.png" width="619">
 
 6. The app will report back if signing was successful.
 
-![sign_existing_success](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/sign_existing_success.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/sign_existing_success.png" width="619">
+
+<br/>
 
 ## Creating notarized packages
 
