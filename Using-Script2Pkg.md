@@ -77,7 +77,8 @@ The app is able to sign existing packages. This allows you to sign an existing p
 
 3. Under the `File`  menu, choose `Sign Existing Package…`
 
-<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_file_sign.png" width="425">
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_file_sign.png" width="425"><br/>
+<br/>
 
 4. Select the package you want to sign and click the `Sign` button.
 
