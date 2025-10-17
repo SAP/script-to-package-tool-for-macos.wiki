@@ -32,6 +32,6 @@ If you want to create a notarized package that contains other packages or binari
 
 ### What if I'm not seeing notifications? 
 
-Open System Settings or System Preferences, depending on your macOS version, and then select **Notifications**. Find **Script2Pkg** in the list of applications and change the notification style to **Alerts**.
+Open System Settings or System Preferences, depending on your macOS version, and then select **Notifications**. Find _**Script2Pkg**_ in the list of applications and change the notification style to **Alerts**.
 
 **Note:** If a large number of packages are built at once, a notification is not displayed for each generated package.
