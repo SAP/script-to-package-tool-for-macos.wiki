@@ -39,28 +39,27 @@ To create a signed payload-free package using this app, you will need these thin
 
 Once you have all items available, please use the procedure to create a signed payload-free package:
 
- 
+<br/>
 
 1. Launch the app.
 
-![mainwindow_noselection](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_noselection.png)
-
-
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_noselection.png" width="619">
 
 2. Select the `Sign packages` option.
 
-![mainwindow_signing.png](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_signing.png)
-
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_signing.png" width="619">
 
 3. Click the `Select scripts`button.
 
 4. In the window which appears, select the script(s) you want to use and click the  `Build` button.
 
-![mainwindow_choosescript](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_choosescript.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_choosescript.png" width="912">
 
 5. Installer package(s) will be created and stored in the same location as the script(s) which were selected. Each installer package will have the same name as the source script.
 
-![finder_package](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/finder_package.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/finder_package" width="703">
+
+<br/>
 
 ## Signing existing packages
 
