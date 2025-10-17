@@ -8,12 +8,9 @@ Apple has provided documentation on how to obtain and install  Developer ID  cer
 
 If you have Xcode installed, you may use it for creating and managing code signing certificates.  Apple has provided documentation on how to obtain and install  Developer ID  certificates using Xcode: [Manage signing certificates](https://help.apple.com/xcode/mac/current/#/dev154b28f09)
 
- 
-
 Once the  Developer ID Installer  certificate is installed in a keychain on your Mac, it should be listed next to  Development team:  in the main app window.
 
-![mainwindow_noselection](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_noselection.png)
-
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_noselection.png" width="619">
 
 **Reverting to Default Settings**
 
