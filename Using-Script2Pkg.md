@@ -182,19 +182,21 @@ The names of the scripts must also be exactly as described, as the Installer app
 
 Once you have all items available, please use the procedure to create the package:
 
+<br/>
+
 1. Launch the app.
 
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_noselection.png" width="619">
 
 2. If you want to sign the installer package you're creating, make sure at least the `Sign packages` option is selected. Also select the  `Notarize packages` option if you want the package to be notarized.
 
-![mainwindow_signing.png](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_signing.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_signing.png" width="619">
 
-3. Click the `Select scripts`button.
+3. Click the `Select scripts` button.
 
 4. In the window which appears, select the folder containing your components and click the `Build` button. In this example, the `jq` binary is included besides the `postinstall` script, so the `postinstall` script can run `jq` right from within the package without installing it.
 
-![mainwindow_choosefolder](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_choosefolder.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_choosefolder.png" width="912">
 
 5. The installer package will be created and stored in the same location as the folder which was selected. The installer package will have the same name as the source folder.
 
@@ -209,9 +211,9 @@ The app is able to check any installer package and report on the following:
 * if the installer package is signed with a valid code signing certificate
 * if the installer package is signed with a valid code signing certificate and notarized
 
- 
 Once you have an installer package that you want to check, please use the procedure below to validate its status:
 
+<br/>
 
 1. Launch the app.
 
