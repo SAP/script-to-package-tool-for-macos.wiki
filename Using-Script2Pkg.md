@@ -445,6 +445,8 @@ By default, installer packages created by this tool are component packages, but 
 
 If you need to create distribution packages, use the following procedure:
 
+<br/>
+
 1. Go to the `Script2Pkg` menu and select `Settings…`
 
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png" width="349"><br/>
@@ -456,7 +458,7 @@ If you need to create distribution packages, use the following procedure:
 
 3. Enable the `Create distribution packages` option.
 
-![settings_packaging_distribution](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_packaging_distribution.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_packaging_distribution.png" width="612">
 
 **Reverting to Default Settings**
 
