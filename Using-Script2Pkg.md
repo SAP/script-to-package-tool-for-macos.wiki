@@ -348,12 +348,12 @@ If you want to choose an alternate identifier prefix, use the following procedur
 
 1. Go to the `Script2Pkg` menu and select `Settings…`
 
- ![menu_script2pkg_settings](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_script2pkg_settings.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png" width="349"><br/>
+<br/>
  
  2. Select the `Packaging` option.
  
- ![settings_packaging](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_packaging.png)
-
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_packaging.png" width="619">
 
 3. Click in the `Package identifier prefix:` entry blank and enter whatever you want as the new identifier prefix. Packages created by the app will now use this identifier prefix, followed by a UUID, as the package identifier.
 
@@ -383,7 +383,7 @@ By default, installer packages created by this tool will not leave an installer 
  
  2. Select the `Packaging` option.
 
- ![settings_packaging](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_packaging.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_packaging.png" width="619">
 
 3. Enable the `Create package receipts` option.
  
@@ -412,9 +412,7 @@ If you want to choose an alternate version number, use the following procedure:
  
  2. Select the `Packaging` option.
 
- ![settings_packaging](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_packaging.png)
-
-
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_packaging.png" width="619">
 
 3. Click in the `Default package version:` entry blank and enter whatever numeric value you want as the new version number. Packages created by the app will now use this as the package version number.
 
@@ -447,7 +445,7 @@ If you need to create distribution packages, use the following procedure:
 
 2. Select the `Packaging` option.
 
-![settings_packaging](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_packaging.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_packaging.png" width="619">
 
 3. Enable the `Create distribution packages` option.
 
