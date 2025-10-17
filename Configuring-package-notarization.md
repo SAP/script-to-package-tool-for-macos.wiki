@@ -2,7 +2,7 @@
 
 <br/>
 
-Notarization is an additional safeguard against signed installer packages being modified by a malicious third party. The Apple notary service is an automated system that scans an installer package for malicious content and checks for code-signing issues, so notarization ensures that Apple has verified that the signed code is free of malicious content. For more information on notarization, please see the [FAQ](https://LINK/) 
+Notarization is an additional safeguard against signed installer packages being modified by a malicious third party. The Apple notary service is an automated system that scans an installer package for malicious content and checks for code-signing issues, so notarization ensures that Apple has verified that the signed code is free of malicious content. For more information on notarization, please see the [FAQ](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Frequently-Asked-Questions) 
 
 To use notarization with this app, you will need an app-specific password for the Apple ID of an Apple Developer account. This may be the same account which generated your Developer ID Installer certificate, but this is not required. For more information on this, please see the following link: [Customizing the notarization workflow](https://developer.apple.com/documentation/security/notarizing_macos_software_before_distribution/customizing_the_notarization_workflow)
 
@@ -17,19 +17,19 @@ Once the needed support tools have been installed, package signing has been conf
 
 1. Launch the app.
 
-![mainwindow_noselection](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_noselection.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_noselection.png" width="619">
 
 2. Enable the `Sign packages` option.
 
-![mainwindow_signing](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_signing.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_signing.png" width="619">
 
 3. Enable the `Notarize packages` option. You will be prompted for the Apple ID of the Apple Developer account, as well as the app-specific password created for that account.
 
-![mainwindow_notarizing_credentials](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_notarizing_credentials.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_notarizing_credentials.png" width="619">
 
 4. The `Notarize packages` option will be enabled once the credentials have been entered.
 
-![mainwindow_notarizing](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_notarizing.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_notarizing.png" width="619">
 
 **Reverting to Default Settings**
 
