@@ -6,7 +6,8 @@ To notarize installer packages, Xcode 13, the Command Line Tools for Xcode 13, o
 
 1. Go to the `Script2Pkg` menu and select `Settings…`
 
-<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png" width="349">
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png" width="349"><br/>
+<br/>
 
 2. Select the `General `option.
 
