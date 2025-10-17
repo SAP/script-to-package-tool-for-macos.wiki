@@ -267,7 +267,8 @@ To configure notifications about new packages following their creation, use the 
 
 With the the `Show notification when packaging has been finished` option enabled, creation of new packages will include a notification from Notification Center similar to the one shown below.
 
-<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/notification.png" width="370">
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/notification.png" width="370"><br/>
+<br/>
 
 **Reverting to Default Settings**
 
