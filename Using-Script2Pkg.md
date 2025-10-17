@@ -259,20 +259,21 @@ To configure notifications about new packages following their creation, use the 
 
 2. Select the `General` option.
 
-![settings_general_toolsmissing](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_general_toolsmissing.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_general_toolsmissing.png" width="612">
 
 3. To enable notifications, select the `Show notification when packaging has been finished` option.
 
-![settings_general_notifications](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_general_notifications.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_general_notifications.png" width="612">
 
 With the the `Show notification when packaging has been finished` option enabled, creation of new packages will include a notification from Notification Center similar to the one shown below.
 
-![notification](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/notification.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/notification.png" width="370">
 
 **Reverting to Default Settings**
 
 To reset back to the default settings, de-select the `Show notification when packaging has been finished` option.
 
+<br/>
 
 ## Choosing a package location
 
