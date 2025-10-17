@@ -19,7 +19,7 @@ Once you have both of those items available, please use the procedure to create 
 
 2. Click the `Select scripts` button.
 
-3. In the window which appears, select the script(s) you want to use and click the  `Build` button.
+3. In the window which appears, select the script(s) you want to use and click the `Build` button.
 
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_choosescript.png" width="912">
 
@@ -49,9 +49,9 @@ Once you have all items available, please use the procedure to create a signed p
 
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_signing.png" width="619">
 
-3. Click the `Select scripts`button.
+3. Click the `Select scripts` button.
 
-4. In the window which appears, select the script(s) you want to use and click the  `Build` button.
+4. In the window which appears, select the script(s) you want to use and click the `Build` button.
 
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_choosescript.png" width="912">
 
@@ -121,7 +121,7 @@ Once you have all items available, please use the procedure to create a signed a
 
 4. Click the `Select scripts` button.
 
-5. In the window which appears, select the script(s) you want to use and click the  `Build` button.
+5. In the window which appears, select the script(s) you want to use and click the `Build` button.
 
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_choosescript.png" width="912">
 
