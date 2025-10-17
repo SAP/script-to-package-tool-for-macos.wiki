@@ -294,7 +294,7 @@ By default, new packages will be stored in the same location as the selected scr
 To change the location where packages are stored following their creation, select the `Package location:` drop-down menu and select a new location.
 
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_locations_other.png" width="612"><br/>
-<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_locations_choose.png" width="612">
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_locations_choose.png" width="834">
 
 **Reverting to Default Settings**
 
