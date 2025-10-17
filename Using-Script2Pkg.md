@@ -381,6 +381,8 @@ Normally, a receipt file is created each time you install new software via a pac
 
 By default, installer packages created by this tool will not leave an installer package receipt when the package is installed. If you need to create installer packages which leave package receipts, use the following procedure:
 
+<br/>
+
 1. Go to the `Script2Pkg` menu and select `Settings…`
 
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png" width="349"><br/>
