@@ -135,9 +135,11 @@ Once you have all items available, please use the procedure to create a signed a
 
 The app is able to notarize existing packages. Once you have an installer package you want to notarize, please use the procedure below:
 
+<br/>
+
 1. Launch the app.
 
-![mainwindow_noselection](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_noselection.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_noselection.png" width="619">
 
 2. Make sure the `Sign packages` and the `Notarize packages` options are selected.
 
@@ -179,8 +181,7 @@ Once you have all items available, please use the procedure to create the packag
 
 1. Launch the app.
 
-![mainwindow_noselection](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_noselection.png)
-
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_noselection.png" width="619">
 
 2. If you want to sign the installer package you're creating, make sure at least the `Sign packages` option is selected. Also select the  `Notarize packages` option if you want the package to be notarized.
 
