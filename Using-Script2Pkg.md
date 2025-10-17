@@ -147,19 +147,22 @@ The app is able to notarize existing packages. Once you have an installer packag
 
 3. Under the `File` menu, choose `Notarize Existing Package…`
 
-![menu_file_notarize](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_file_notarize.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_file_notarize.png" width="425"><br/>
+<br/>
 
 4. Select the package you want to notarize and click the `Notarize` button.
 
-![menu_file_notarize_select](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_file_notarize_select.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_file_notarize_select.png" width="942">
 
 Notarizing a package (especially very large ones) may take a while…
 
-![notarize_exisiting_wait](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/notarize_exisiting_wait.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/notarize_exisiting_wait.png" width="619">
 
 5. The app will report back if notarization was successful.
 
-![notarize_existing_success](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/notarize_existing_success.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/notarize_existing_success.png" width="619">
+
+<br/>
 
 ## Creating folder-based packages
 
