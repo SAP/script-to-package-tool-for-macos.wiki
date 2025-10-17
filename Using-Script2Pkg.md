@@ -219,31 +219,32 @@ Once you have an installer package that you want to check, please use the proced
 
 2. Under the `File` menu, choose `Validate Package Signature…`
 
-![menu_file_validate](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_file_validate.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_file_validate.png" width="425"><br/>
+<br/>
 
 3. Select the package you want to check and click the `Validate` button.
 
-![menu_file_validate_select](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_file_validate_select.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_file_validate_select.png" width="942">
 
 The app will report back on the package signing and notarization status.
 
-
 Package not signed or notarized
 
-![validation_unsigned](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/validation_unsigned.png)
-
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/validation_unsigned.png" width="619">
 
 Package signed with an expired certificate
 
-![validation_expired](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/validation_expired.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/validation_expired.png" width="619">
 
 Package signed with a valid certificate and not notarized
 
-![validation_signed](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/validation_signed.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/validation_signed.png" width="619">
 
 Package signed with a valid certificate and notarized
 
-![validation_notarized](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/validation_notarized.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/validation_notarized.png" width="619">
+
+<br/>
 
 ## Notifying about new packages
 
