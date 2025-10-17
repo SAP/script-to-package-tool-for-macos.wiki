@@ -228,19 +228,19 @@ Once you have an installer package that you want to check, please use the proced
 
 The app will report back on the package signing and notarization status.
 
-Package not signed or notarized
+Package not signed or notarized:
 
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/validation_unsigned.png" width="619">
 
-Package signed with an expired certificate
+Package signed with an expired certificate:
 
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/validation_expired.png" width="619">
 
-Package signed with a valid certificate and not notarized
+Package signed with a valid certificate and not notarized:
 
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/validation_signed.png" width="619">
 
-Package signed with a valid certificate and notarized
+Package signed with a valid certificate and notarized:
 
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/validation_notarized.png" width="619">
 
@@ -250,10 +250,12 @@ Package signed with a valid certificate and notarized
 
 To configure notifications about new packages following their creation, use the following procedure:
 
+<br/>
 
 1. Go to the `Script2Pkg` menu and select `Settings…`
 
-![menu_script2pkg_settings](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_script2pkg_settings.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png" width="349"><br/>
+<br/>
 
 2. Select the `General` option.
 
@@ -278,8 +280,8 @@ By default, new packages will be stored in the same location as the selected scr
 
 1. Go to the `Script2Pkg` menu and select `Settings…`
 
- ![menu_script2pkg_settings](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_script2pkg_settings.png)
- 
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png" width="349"><br/>
+<br/> 
 
 2. Select the `Locations` option.
 
@@ -297,7 +299,8 @@ To change the location where packages are stored following their creation, selec
 
 To change back to the default location, select the  `Package location:`  drop-down menu and select the `Same as script` option.
 
-![menu_script2pkg_settings](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_script2pkg_settings.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png" width="349"><br/>
+<br/>
 
 ## Duplicate package name handling
 
@@ -309,7 +312,8 @@ To configure new packages to automatically overwrite existing packages as part o
 
 1. Go to the `Script2Pkg` menu and select `Settings…`
 
- ![menu_script2pkg_settings](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_script2pkg_settings.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png" width="349"><br/>
+<br/>
  
  2. Select the `Locations` option.
  
@@ -379,7 +383,8 @@ By default, installer packages created by this tool will not leave an installer 
 
 1. Go to the `Script2Pkg` menu and select `Settings…`
 
- ![menu_script2pkg_settings](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_script2pkg_settings.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png" width="349"><br/>
+<br/>
  
  2. Select the `Packaging` option.
 
@@ -408,7 +413,8 @@ If you want to choose an alternate version number, use the following procedure:
 
 1. Go to the `Script2Pkg` menu and select `Settings…`
 
- ![menu_script2pkg_settings](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_script2pkg_settings.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png" width="349"><br/>
+<br/>
  
  2. Select the `Packaging` option.
 
@@ -441,7 +447,8 @@ If you need to create distribution packages, use the following procedure:
 
 1. Go to the `Script2Pkg` menu and select `Settings…`
 
-![menu_script2pkg_settings](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/menu_script2pkg_settings.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png" width="349"><br/>
+<br/>
 
 2. Select the `Packaging` option.
 
