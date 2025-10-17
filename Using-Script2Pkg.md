@@ -280,6 +280,8 @@ To reset back to the default settings, de-select the `Show notification when pac
 
 By default, new packages will be stored in the same location as the selected script(s). If you want to choose an alternate storage location, use the following procedure:
 
+<br/>
+
 1. Go to the `Script2Pkg` menu and select `Settings…`
 
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png" width="349"><br/>
@@ -287,21 +289,19 @@ By default, new packages will be stored in the same location as the selected scr
 
 2. Select the `Locations` option.
 
-![settings_locations_overwrite_selected](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_locations_overwrite_selected.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_locations_overwrite_selected.png" width="612">
 
-To change the location where packages are stored following their creation, select the  `Package location:`  drop-down menu and select a new location.
+To change the location where packages are stored following their creation, select the `Package location:` drop-down menu and select a new location.
 
-![settings_locations_other](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_locations_other.png)
-
-![settings_locations_choose](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_locations_choose.png)
-
-![settings_locations_sameasscript](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_locations_sameasscript.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_locations_other.png" width="612"><br/>
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_locations_choose.png" width="612">
 
 **Reverting to Default Settings**
 
 To change back to the default location, select the  `Package location:`  drop-down menu and select the `Same as script` option.
 
-<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png" width="349"><br/>
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_locations_sameasscript.png" width="612">
+
 <br/>
 
 ## Duplicate package name handling
