@@ -1,3 +1,7 @@
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/script2pkg_banner_github.png" width="879"><br/>
+
+<br/>
+
 To sign an installer package using a code signing certificate, you will need a  Developer ID Installer  certificate installed in a keychain on your Mac. 
 
 Apple has provided documentation on how to obtain and install  Developer ID  certificates: [Create Developer ID certificates](https://developer.apple.com/help/account/create-certificates/create-developer-id-certificates)
