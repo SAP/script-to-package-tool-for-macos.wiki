@@ -9,7 +9,9 @@ To create a payload-free package using this app, you will need two things:
 * The app
 * A script
 
-Once you have both of those items available, please use the procedure to create a payload-free package.
+Once you have both of those items available, please use this procedure to create a payload-free package:
+
+<br/>
 
 1. Launch the app.
 
