@@ -308,33 +308,31 @@ To change back to the default location, select the  `Package location:`  drop-do
 
 By default, new packages with the same name as an existing package stored in the same location will be re-named to avoid having the same name as the existing package. This behavior can be changed to overwrite the existing package.
 
- 
-
 To configure new packages to automatically overwrite existing packages as part of the package creation process, use the following procedure:
+
+<br/>
 
 1. Go to the `Script2Pkg` menu and select `Settings…`
 
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png" width="349"><br/>
 <br/>
  
- 2. Select the `Locations` option.
+2. Select the `Locations` option.
  
- ![settings_locations](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_locations.png)
-
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_locations.png" width="612">
 
 3. Select the `If package exists:` drop-down menu and choose `Overwrite new package`.
 
- ![settings_locations_overwrite](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_locations_overwrite.png)
-
- ![settings_locations_overwrite_selected](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_locations_overwrite_selected.png)
- 
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_locations_overwrite.png" width="612"></br>
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_locations_overwrite_selected.png" width="612">
 
 **Reverting to Default Settings**
 
 To change back to the default setting, select the `If package exists:` drop-down menu and choose `Rename new package`.
 
- ![settings_locations_rename](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_locations_rename.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_locations_rename.png" width="612">
 
+<br/>
 
 ## Setting package identifier
 
