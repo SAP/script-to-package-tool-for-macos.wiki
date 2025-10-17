@@ -99,11 +99,8 @@ The app is able to sign existing packages. This allows you to sign an existing p
 To create a notarized payload-free package using this app, you will need these things:
 
 * The app
-
 * [The app configured for signing](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Configuring-package-signing)
-
 * [The app configured for notarizing](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Configuring-package-notarization) 
-
 * A script
 
 Once you have all items available, please use the procedure to create a signed and notarized payload-free package:
@@ -206,7 +203,6 @@ Once you have all items available, please use the procedure to create the packag
 The app is able to check any installer package and report on the following:
 
 * if the installer package is signed with a valid code signing certificate
-
 * if the installer package is signed with a valid code signing certificate and notarized
 
  
@@ -422,9 +418,7 @@ You can also set the app to try and detect version information from the script�
  
 
 * Go to the `Script2Pkg` menu and select `Settings…`
-
 * Select the `Packaging` option.
-
 * Enable the `Use package version from script name if possible` option. Packages created by the app will now try to identify version information from the script’s name and use that information as the package version number.
 
  ![settings_packaging_versionfromscript](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_packaging_versionfromscript.png)
