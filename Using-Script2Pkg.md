@@ -75,7 +75,7 @@ The app is able to sign existing packages. This allows you to sign an existing p
 
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_signing.png" width="619">
 
-3. Under the `File`  menu, choose `Sign Existing Package…`
+3. Under the `File` menu, choose `Sign Existing Package…`
 
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_file_sign.png" width="425"><br/>
 <br/>
@@ -188,7 +188,7 @@ Once you have all items available, please use the procedure to create the packag
 
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_noselection.png" width="619">
 
-2. If you want to sign the installer package you're creating, make sure at least the `Sign packages` option is selected. Also select the  `Notarize packages` option if you want the package to be notarized.
+2. If you want to sign the installer package you're creating, make sure at least the `Sign packages` option is selected. Also select the `Notarize packages` option if you want the package to be notarized.
 
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_signing.png" width="619">
 
@@ -298,7 +298,7 @@ To change the location where packages are stored following their creation, selec
 
 **Reverting to Default Settings**
 
-To change back to the default location, select the  `Package location:`  drop-down menu and select the `Same as script` option.
+To change back to the default location, select the `Package location:` drop-down menu and select the `Same as script` option.
 
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_locations_sameasscript.png" width="612">
 
@@ -340,9 +340,9 @@ All macOS installer packages need an identifier so that macOS can recognize if a
 
  
 
-By default, the package identifier used by the app will begin with the following:  corp.sap.Script2Pkg
+By default, the package identifier used by the app will begin with the following: corp.sap.Script2Pkg
 
-This is referred to in the context of the app as the  identifier prefix . The remainder of the identifier will be a UUID. For example, using the default settings will may result in a package with the following package identifier:  
+This is referred to in the context of the app as the identifier prefix . The remainder of the identifier will be a UUID. For example, using the default settings will may result in a package with the following package identifier:
 
 `corp.sap.Script2Pkg.5BA0E8CB-99B2-4FC2-85AE-0C1CC85ACC05`
 
@@ -355,7 +355,7 @@ If you want to choose an alternate identifier prefix, use the following procedur
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png" width="349"><br/>
 <br/>
  
- 2. Select the `Packaging` option.
+2. Select the `Packaging` option.
  
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_packaging.png" width="619">
 
@@ -363,7 +363,7 @@ If you want to choose an alternate identifier prefix, use the following procedur
 
  ![settings_packaging_identifier](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_packaging_identifier.png)
 
-If you want to have whatever you entered into the `Package identifier prefix:` entry blank to be the complete package identifier, enable the  Use prefix as fixed package identifier  option.
+If you want to have whatever you entered into the `Package identifier prefix:` entry blank to be the complete package identifier, enable the `Use prefix as fixed package identifier` option.
 
 Packages created by the app will now use the identifier prefix as the package identifier. No UUID information will be added to the package identifier.
 
@@ -371,11 +371,11 @@ Packages created by the app will now use the identifier prefix as the package id
 
 **Reverting to Default Settings**
 
-To reset back to the default settings, remove the current entry in the  `Package identifier prefix:` entry blank. If applicable, also uncheck `Use prefix as fixed package identifier` option.
+To reset back to the default settings, remove the current entry in the `Package identifier prefix:` entry blank. If applicable, also uncheck `Use prefix as fixed package identifier` option.
 
 ## Setting package receipt creation <!-- Link missing-->
 
-Installer package receipt files are used by macOS to maintain a record of what the Installer application has installed. For more information on installer package receipts,  please see the [FAQ](https://LINK/) 
+Installer package receipt files are used by macOS to maintain a record of what the Installer application has installed. For more information on installer package receipts, please see the [FAQ](https://LINK/) 
 
 Normally, a receipt file is created each time you install new software via a package file but there is an exception to this rule: payload-free packages normally do not install any files and do not leave a receipt behind.
 
@@ -386,7 +386,7 @@ By default, installer packages created by this tool will not leave an installer 
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png" width="349"><br/>
 <br/>
  
- 2. Select the `Packaging` option.
+2. Select the `Packaging` option.
 
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_packaging.png" width="619">
 
@@ -416,7 +416,7 @@ If you want to choose an alternate version number, use the following procedure:
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/menu_script2pkg_settings.png" width="349"><br/>
 <br/>
  
- 2. Select the `Packaging` option.
+2. Select the `Packaging` option.
 
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_packaging.png" width="619">
 
@@ -424,7 +424,7 @@ If you want to choose an alternate version number, use the following procedure:
 
  ![settings_packaging_version](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/settings_packaging_version.png)
 
-You can also set the app to try and detect version information from the script’s filename. For example, if the script is named as follows, the app can be set to detect the version information and use it when creating the package:  example_3.0.0.sh
+You can also set the app to try and detect version information from the script’s filename. For example, if the script is named as follows, the app can be set to detect the version information and use it when creating the package: `example_3.0.0.sh`
 
  
 
@@ -436,7 +436,7 @@ You can also set the app to try and detect version information from the script�
 
 **Reverting to Default Settings**
 
-To reset back to the default settings, remove the current entry in the `Default package version:`  entry blank. If applicable, also uncheck the `Use package version from script name if possible` option.
+To reset back to the default settings, remove the current entry in the `Default package version:` entry blank. If applicable, also uncheck the `Use package version from script name if possible` option.
 
 
 ## Creating distribution packages
@@ -460,4 +460,4 @@ If you need to create distribution packages, use the following procedure:
 
 **Reverting to Default Settings**
 
-To reset back to the default settings, uncheck the `Create distribution packages`  option.
+To reset back to the default settings, uncheck the `Create distribution packages` option.
