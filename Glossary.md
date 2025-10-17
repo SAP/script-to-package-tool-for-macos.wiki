@@ -30,6 +30,7 @@ Installer package receipt files are used by macOS to maintain a record of what t
 * Package identifier: This is a string which is used to uniquely identify an installer package.
 * Package version: This is a string used to store version information for the installer package.
 
- 
+<br/>
+
 >[!NOTE]
 >[There is an option available to enable packages created by this app to leave a receipt](https://github.com/SAP/script-to-package-tool-for-macos/wiki/Using-Script2Pkg#setting-package-receipt-creation-), so that installation of the payload-free packages created by this app leave a receipt to help track their installation.
