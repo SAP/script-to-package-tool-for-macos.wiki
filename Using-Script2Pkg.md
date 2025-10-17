@@ -11,8 +11,6 @@ To create a payload-free package using this app, you will need two things:
 
 Once you have both of those items available, please use the procedure to create a payload-free package.
 
- 
-
 1. Launch the app.
 
 <img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_disabled.png" width="619">
