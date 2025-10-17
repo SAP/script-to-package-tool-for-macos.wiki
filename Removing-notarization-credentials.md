@@ -17,7 +17,7 @@ Once you have entered credentials for notarization, they are stored in your acco
 
 4. Click the `Invalidate` button in the confirmation dialog.
 
-  ![settings_credentials_invalidate](https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_credentials_invalidate.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/settings_credentials_invalidate.png" width="612">
 
 Once the credentials have been invalidated, the `Notarize packages` option will no longer be enabled in the main app window.
 
