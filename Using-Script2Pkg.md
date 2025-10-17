@@ -9,7 +9,7 @@ To create a payload-free package using this app, you will need two things:
 * The app
 * A script
 
-Once you have both of those items available, please use this procedure to create a payload-free package:
+Once you have both of those items available, please use the procedure to create a payload-free package:
 
 <br/>
 
@@ -108,28 +108,31 @@ To create a notarized payload-free package using this app, you will need these t
 
 Once you have all items available, please use the procedure to create a signed and notarized payload-free package:
 
+<br/>
+
 1. Launch the app.
 
-![mainwindow_noselection](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_noselection.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_noselection.png" width="619">
 
 2. Select the `Sign packages` option.
 
-![mainwindow_signing](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_signing.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_signing.png" width="619">
 
 3. Select the `Notarize packages` option.
 
-![mainwindow_notarizing](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_notarizing.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_notarizing.png" width="619">
 
 4. Click the `Select scripts` button.
 
 5. In the window which appears, select the script(s) you want to use and click the  `Build` button.
 
-
-![mainwindow_choosescript](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_choosescript.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_choosescript.png" width="912">
 
 6. Installer package(s) will be created and stored in the same location as the script(s) which were selected. Each installer package will have the same name as the source script.
 
-![finder_package](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/finder_package.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/finder_package.png" width="703">
+
+<br/>
 
 ## Notarizing existing packages
 
@@ -141,7 +144,7 @@ The app is able to notarize existing packages. Once you have an installer packag
 
 2. Make sure the `Sign packages` and the `Notarize packages` options are selected.
 
-![mainwindow_notarizing](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/mainwindow_notarizing.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/mainwindow_notarizing.png" width="619">
 
 3. Under the `File` menu, choose `Notarize Existing Package…`
 
@@ -194,8 +197,9 @@ Once you have all items available, please use the procedure to create the packag
 
 5. The installer package will be created and stored in the same location as the folder which was selected. The installer package will have the same name as the source folder.
 
-![finder_package](https://github.com/SAP/script-to-package-tool-for-macos/raw/main/readme_images/finder_package.png)
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/finder_package.png" width="703">
 
+<br/>
 
 ## Verifying installer packages
 
