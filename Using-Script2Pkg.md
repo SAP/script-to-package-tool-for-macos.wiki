@@ -57,7 +57,7 @@ Once you have all items available, please use the procedure to create a signed p
 
 5. Installer package(s) will be created and stored in the same location as the script(s) which were selected. Each installer package will have the same name as the source script.
 
-<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/finder_package" width="703">
+<img src="https://github.com/SAP/script-to-package-tool-for-macos/blob/main/readme_images/finder_package.png" width="703">
 
 <br/>
 
